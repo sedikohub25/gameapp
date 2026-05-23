@@ -1,0 +1,39 @@
+```
+# Flutter/Dart specific
+.dart_tool/
+.build/
+packages/
+*.iws
+*.sw?
+lib/**/*.g.dart
+test/**/.plugin_symlinks
+
+# Dependencies
+.pub/
+.dart_tool/
+build/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+**/logs
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+```
